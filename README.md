@@ -42,6 +42,11 @@ Track loss values across epochs to visualize convergence.
 
 ### 🔹 STEP 6: Visualize the Best-Fit Line  
 Compare predicted outputs with actual dataset values.
+
+### 🔹 STEP 7: Make Predictions  
+Use the trained model to predict outputs for new input values.
+
+
 ## PROGRAM
 ```python
 import torch
@@ -136,5 +141,4 @@ Extend to multi-layer neural networks
 Apply on real-world datasets
 Introduce train-test split for evaluation
 
-### 🔹 STEP 7: Make Predictions  
-Use the trained model to predict outputs for new input values.
+
